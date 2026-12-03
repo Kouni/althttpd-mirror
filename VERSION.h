@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <base href="https://sqlite.org/althttpd/doc/trunk/althttpd.md">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'nonce-21433c69dcbcc0ef7f4c5ca515f27a4c2aeee5dd3419119d'; style-src 'self' 'unsafe-inline'; img-src * data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'nonce-69a7767a0714a84782c87022b891609a9012c2eacf38ab5b'; style-src 'self' 'unsafe-inline'; img-src * data:">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Althttpd: The Althttpd Webserver</title>
 <link rel="alternate" type="application/rss+xml" title="RSS Feed"  href="/althttpd/timeline.rss">
-<link rel="stylesheet" href="/althttpd/style.css?id=15223e82" type="text/css">
+<link rel="stylesheet" href="/althttpd/style.css?id=71741470" type="text/css">
 </head>
 <body class="doc rpage-doc cpage-doc">
 <header>
@@ -367,11 +367,11 @@ reset.</p>
 <code>-DBANISH_TIME=N</code>, where N is a number of seconds defaulting to 300.</p>
 
 </div>
-<script nonce='21433c69dcbcc0ef7f4c5ca515f27a4c2aeee5dd3419119d'>/* builtin.c:649 */
+<script nonce='69a7767a0714a84782c87022b891609a9012c2eacf38ab5b'>/* builtin.c:649 */
 (function(){
 if(window.NodeList && !NodeList.prototype.forEach){NodeList.prototype.forEach = Array.prototype.forEach;}
 if(!window.fossil) window.fossil={};
-window.fossil.version = "2.29 [972c442ceb] 2026-11-30 15:32:38 UTC";
+window.fossil.version = "2.29 [d2c134859c] 2026-12-02 19:03:27 UTC";
 window.fossil.rootPath = "/althttpd"+'/';
 window.fossil.config = {projectName: "Althttpd",
 shortProjectName: "althttpd",
@@ -390,22 +390,22 @@ if(fossil.config.skin.isDark) document.body.classList.add('fossil-dark-style');
 window.fossil.page = {name:"doc/trunk/althttpd.md"};
 })();
 </script>
-<script nonce='21433c69dcbcc0ef7f4c5ca515f27a4c2aeee5dd3419119d'>/* doc.c:438 */
+<script nonce='69a7767a0714a84782c87022b891609a9012c2eacf38ab5b'>/* doc.c:438 */
 window.addEventListener('load', ()=>window.fossil.pikchr.addSrcView(), false);
 </script>
 </div>
 <footer>
 This page was generated in about
 0.006s by
-Fossil 2.29 [972c442ceb] 2026-11-30 15:32:38
+Fossil 2.29 [d2c134859c] 2026-12-02 19:03:27
 </footer>
-<script nonce="21433c69dcbcc0ef7f4c5ca515f27a4c2aeee5dd3419119d">/* style.c:944 */
+<script nonce="69a7767a0714a84782c87022b891609a9012c2eacf38ab5b">/* style.c:944 */
 function debugMsg(msg){
 var n = document.getElementById("debugMsg");
 if(n){n.textContent=msg;}
 }
 </script>
-<script nonce='21433c69dcbcc0ef7f4c5ca515f27a4c2aeee5dd3419119d'>
+<script nonce='69a7767a0714a84782c87022b891609a9012c2eacf38ab5b'>
 /* hbmenu.js *************************************************************/
 (function() {
 var hbButton = document.getElementById("hbbtn");
