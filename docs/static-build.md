@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <base href="https://sqlite.org/althttpd/doc/trunk/althttpd.md">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'nonce-d98aa6b14a46fd088feada453a36128fa8edd683108ade49'; style-src 'self' 'unsafe-inline'; img-src * data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'nonce-a2742b2fa3fee5e7eaf0b8fbcb7b1bea24236b7011db405c'; style-src 'self' 'unsafe-inline'; img-src * data:">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Althttpd: The Althttpd Webserver</title>
 <link rel="alternate" type="application/rss+xml" title="RSS Feed"  href="/althttpd/timeline.rss">
@@ -367,7 +367,7 @@ reset.</p>
 <code>-DBANISH_TIME=N</code>, where N is a number of seconds defaulting to 300.</p>
 
 </div>
-<script nonce='d98aa6b14a46fd088feada453a36128fa8edd683108ade49'>/* builtin.c:649 */
+<script nonce='a2742b2fa3fee5e7eaf0b8fbcb7b1bea24236b7011db405c'>/* builtin.c:649 */
 (function(){
 if(window.NodeList && !NodeList.prototype.forEach){NodeList.prototype.forEach = Array.prototype.forEach;}
 if(!window.fossil) window.fossil={};
@@ -390,22 +390,22 @@ if(fossil.config.skin.isDark) document.body.classList.add('fossil-dark-style');
 window.fossil.page = {name:"doc/trunk/althttpd.md"};
 })();
 </script>
-<script nonce='d98aa6b14a46fd088feada453a36128fa8edd683108ade49'>/* doc.c:438 */
+<script nonce='a2742b2fa3fee5e7eaf0b8fbcb7b1bea24236b7011db405c'>/* doc.c:438 */
 window.addEventListener('load', ()=>window.fossil.pikchr.addSrcView(), false);
 </script>
 </div>
 <footer>
 This page was generated in about
-0.006s by
+0.007s by
 Fossil 2.29 [dafca28e84] 2026-12-05 19:50:34
 </footer>
-<script nonce="d98aa6b14a46fd088feada453a36128fa8edd683108ade49">/* style.c:944 */
+<script nonce="a2742b2fa3fee5e7eaf0b8fbcb7b1bea24236b7011db405c">/* style.c:944 */
 function debugMsg(msg){
 var n = document.getElementById("debugMsg");
 if(n){n.textContent=msg;}
 }
 </script>
-<script nonce='d98aa6b14a46fd088feada453a36128fa8edd683108ade49'>
+<script nonce='a2742b2fa3fee5e7eaf0b8fbcb7b1bea24236b7011db405c'>
 /* hbmenu.js *************************************************************/
 (function() {
 var hbButton = document.getElementById("hbbtn");
