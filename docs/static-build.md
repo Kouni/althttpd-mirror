@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <base href="https://sqlite.org/althttpd/doc/trunk/althttpd.md">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'nonce-71ad8212c15afbcffdda43cb213bd27a479fb76bc00057bf'; style-src 'self' 'unsafe-inline'; img-src * data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self' 'nonce-cf6de95ddee3e499eca1bf79afb1fce2db3fcf54bf841bcc'; style-src 'self' 'unsafe-inline'; img-src * data:">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Althttpd: The Althttpd Webserver</title>
 <link rel="alternate" type="application/rss+xml" title="RSS Feed"  href="/althttpd/timeline.rss">
-<link rel="stylesheet" href="/althttpd/style.css?id=d4b469e7" type="text/css">
+<link rel="stylesheet" href="/althttpd/style.css?id=6aac7aa8" type="text/css">
+<link rel="icon" href="data:image/gif;base64,R0lGODdhPgBHAPQAAFWBlV+Im2OLnWqQonGWpnSYqH+gr4qotpSwvJ+4w6rAyrTH0LjK0r/P18nX3dTf5N/n6+Lj4uLq7env8fD09vT3+P///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACwAAAAAPgBHAAAF/2BkjWRpnqglKYTApHAsz2ZjADgQVHTvx41Bbuj4GY3BoVJxbMogN+XSST0ppFhmtQopYLNbaiPwBYePifJXe/YhvlFso+3GDh5x6YNOc0gLc1dlE3wzQkoIExBDZEqFMg9lhzgLSgaPMX5qOAiRQwmYMIubBRYNSnOhKZNlDYI5hKoop5sAXjkDsjC3tTmguigTjb0ARcAoEMObuccpyb2/zcG8g9Ixr1jR1iYTAwsTb3882yc3zBMLBmQFCuPkJaMA73U47vMxw7H3MJ44+zLY/sU4gGueAn2rclza9mBCAwQyhrCRBmFAkBgTiGxbsaAAwhP9ANhr1uDAgQUQU//0K9XDGJ8bqUDmWNDjgbY2BFmeGLWjxwGbNOkIgrBTGICJMhIgMDByC62JE24EQGkBwh6MRA8YGOAyTEYAC6s2GqC1wpWUKK6UekC00KERz3CkAYBglE4SFcIh5TP3QYVhBfpF5WQi3ICmdL4+CKfDqi+jAIJamAugraobmhpb6JerEg6i/WKqEkarQNsKQ4iGu3RLtC6zrocEveXnTigKPuKkrEDwp6oKEny8CmtBwV4LXasc+BHvLoxOYSIZmSRjQYIHy7eoMyKIGYwKBhAc/5Hx5owKQrKncDDAgIEJH41Uij+jogLLzvA4N2LAvA+5MqAGAH0+IdbDIQUYuBnnDsn1kBd+aOQAkQINjPTUERUUsJ8RX+GggBABIOCOION9V0AAEDaBzQKNTDWCZyWmQJBrTsQFwAA2MuUJjTFUwiMMxJkwwIk5VBgHV5/58NePafF2lQmLBEDLjSOMgYMQ3n3ngALuEZhCAwU44J9nEEwZSwULpNdgCQ4QJOEPCyiQwJwpCrLHA0JAUMEDfFowgYFmsRLAmjFU8NBcFpVgJwkfShFeAwixx0g7VUwZ2AiLwsWKo0VgcwCTSEhUHA5PVunmF3EaoIADCjqBZw6f1qOSde7VmoCXbVRA2Q0bCuQnAuukqEoIADs=">
 </head>
 <body class="doc rpage-doc cpage-doc">
 <header>
@@ -367,11 +368,11 @@ reset.</p>
 <code>-DBANISH_TIME=N</code>, where N is a number of seconds defaulting to 300.</p>
 
 </div>
-<script nonce='71ad8212c15afbcffdda43cb213bd27a479fb76bc00057bf'>/* builtin.c:649 */
+<script nonce='cf6de95ddee3e499eca1bf79afb1fce2db3fcf54bf841bcc'>/* builtin.c:650 */
 (function(){
 if(window.NodeList && !NodeList.prototype.forEach){NodeList.prototype.forEach = Array.prototype.forEach;}
 if(!window.fossil) window.fossil={};
-window.fossil.version = "2.29 [165f99a7cd] 2026-12-11 16:50:38 UTC";
+window.fossil.version = "2.29 [7cf5eb8adb] 2026-12-20 21:48:05 UTC";
 window.fossil.rootPath = "/althttpd"+'/';
 window.fossil.config = {projectName: "Althttpd",
 shortProjectName: "althttpd",
@@ -390,22 +391,22 @@ if(fossil.config.skin.isDark) document.body.classList.add('fossil-dark-style');
 window.fossil.page = {name:"doc/trunk/althttpd.md"};
 })();
 </script>
-<script nonce='71ad8212c15afbcffdda43cb213bd27a479fb76bc00057bf'>/* doc.c:438 */
+<script nonce='cf6de95ddee3e499eca1bf79afb1fce2db3fcf54bf841bcc'>/* doc.c:438 */
 window.addEventListener('load', ()=>window.fossil.pikchr.addSrcView(), false);
 </script>
 </div>
 <footer>
 This page was generated in about
-0.007s by
-Fossil 2.29 [165f99a7cd] 2026-12-11 16:50:38
+0.005s by
+Fossil 2.29 [7cf5eb8adb] 2026-12-20 21:48:05
 </footer>
-<script nonce="71ad8212c15afbcffdda43cb213bd27a479fb76bc00057bf">/* style.c:944 */
+<script nonce="cf6de95ddee3e499eca1bf79afb1fce2db3fcf54bf841bcc">/* style.c:950 */
 function debugMsg(msg){
 var n = document.getElementById("debugMsg");
 if(n){n.textContent=msg;}
 }
 </script>
-<script nonce='71ad8212c15afbcffdda43cb213bd27a479fb76bc00057bf'>
+<script nonce='cf6de95ddee3e499eca1bf79afb1fce2db3fcf54bf841bcc'>
 /* hbmenu.js *************************************************************/
 (function() {
 var hbButton = document.getElementById("hbbtn");
